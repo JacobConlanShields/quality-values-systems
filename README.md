@@ -12,9 +12,10 @@ Hosted by Jacob Shields. Show links:
 ## What's in here
 
 - `systems/` — the operating systems, one file each. The description
-  system, the social-media clips playbook, and the guest follow-up
-  cadence. Read these first; follow them instead of re-deriving the
-  workflow.
+  system, the social-media clips playbook, the guest follow-up
+  cadence, the hashtag system, the transcript data extraction
+  playbook, and the agent operating guide (`working-with-claude.md`).
+  Read these first; follow them instead of re-deriving the workflow.
 - `episodes/` — episode records. The canonical title inventory
   (`title-map-v2.md`, current as of the Dec 3, 2026 rename), the
   Nov 21, 2026 Spotify and YouTube inventory snapshots (pre-rename
