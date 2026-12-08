@@ -13,8 +13,9 @@ Hosted by Jacob Shields. Show links:
 
 - `systems/` — the operating systems, one file each. The description
   system, the social-media clips playbook, the guest follow-up
-  cadence, the hashtag system, the transcript data extraction
-  playbook, and the agent operating guide (`working-with-claude.md`).
+  cadence, the guest email addresses system, the hashtag system,
+  the transcript data extraction playbook, and the agent operating
+  guide (`working-with-claude.md`).
   Read these first; follow them instead of re-deriving the workflow.
 - `episodes/` — episode records. The canonical title inventory
   (`title-map-v2.md`, current as of the Dec 3, 2026 rename), the
