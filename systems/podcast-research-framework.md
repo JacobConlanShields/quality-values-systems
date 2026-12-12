@@ -44,6 +44,34 @@ studying gets done — and it improves after every batch.
    skipped and why, where time and usage went. The log feeds the learning
    session.
 
+## Shadows and gaps (every episode)
+
+Added by Jake, Dec 12, 2026. Every episode's research also looks at the
+shadows: the unawareness in the conversation, the gaps, the faulty
+foundations and arguments, the missing pieces. This is part of the file
+for each episode, alongside the concepts studied.
+
+Look for:
+- **Unawareness** — what neither host nor guest notices or names.
+- **Gaps** — missing pieces the argument needs but never supplies.
+- **Faulty foundations** — assumptions the conversation builds on without
+  examining them.
+- **Weak arguments** — claims that do not hold, leaps, rhetorical
+  compression presented as fact.
+
+Record each shadow with the same care as a concept: what is missing, why
+it matters, and what would fill it. This is not debunking for its own
+sake. A gap is an inference and is flagged as one; "the guest did not
+address X" and "the guest is wrong about X" are different claims and are
+kept distinct.
+
+Shadows are connection material. One episode's blind spot is often another
+guest's life work; a faulty foundation in one conversation may be repaired
+— or repeated — in another. Map shadow-to-concept and shadow-to-shadow
+connections explicitly, with reasoning, the same as concept connections.
+The missing pieces may end up creating the most interesting connections
+in the brain.
+
 ## Storage
 
 - Concept files live in the brain (`brain/` in the show's repo), upgraded
